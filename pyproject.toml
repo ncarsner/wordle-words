@@ -25,6 +25,10 @@ dev = [
     "pytest-cov>=7.0.0",
 ]
 
+[tool.ruff]
+extend-exclude = ["src/wordle_manager/words.py"]
+force-exclude = true
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 python_files = ["test_*.py", "*_test.py", "tests.py"]
